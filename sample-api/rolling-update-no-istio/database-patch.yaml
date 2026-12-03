@@ -8,6 +8,8 @@ spec:
       containers:
         - name: sample-api
           env:
+            - name: SERVER_PORT
+              value: "8080"
             - name: SPRING_DATASOURCE_URL
               value: jdbc:mysql://mysql-svc.db.svc.cluster.local:3306/sampledb
             - name: SPRING_DATASOURCE_USERNAME
