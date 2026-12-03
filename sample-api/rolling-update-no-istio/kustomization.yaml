@@ -21,3 +21,7 @@ patches:
         path: /spec/template/spec/imagePullSecrets
         value:
           - name: dockerhub-pull
+  - target:
+      kind: Deployment
+      name: sample-api
+    path: database-patch.yaml
